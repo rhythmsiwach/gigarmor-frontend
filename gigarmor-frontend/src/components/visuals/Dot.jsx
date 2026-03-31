@@ -1,0 +1,1 @@
+export default function Dot({ color = "g" }) { return <span className={`sdot sdot-${color}`} />; }

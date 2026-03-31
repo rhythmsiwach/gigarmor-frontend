@@ -1,0 +1,1 @@
+export const triggerService = { list: async () => [], simulate: async () => ({ ok: true }) };

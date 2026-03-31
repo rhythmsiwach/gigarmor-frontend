@@ -1,0 +1,20 @@
+.ga-nav{position:sticky;top:0;z-index:200;background:rgba(11,12,15,.93);backdrop-filter:blur(18px);border-bottom:1px solid var(--bdr);height:58px;display:flex;align-items:center;justify-content:space-between;padding:0 1.5rem;gap:1rem;}
+.nav-logo{display:flex;align-items:center;gap:9px;font-family:var(--fd);font-size:1.45rem;font-weight:900;letter-spacing:.05em;text-transform:uppercase;white-space:nowrap;}
+.logo-hex{width:30px;height:30px;background:var(--amber);clip-path:polygon(50% 0%,100% 25%,100% 75%,50% 100%,0% 75%,0% 25%);display:grid;place-items:center;font-size:.75rem;color:#000;animation:hexPulse 3s ease-in-out infinite;}
+.nav-tabs{display:flex;gap:3px;overflow-x:auto;scrollbar-width:none;}
+.nt{padding:6px 13px;border:none;background:transparent;color:var(--t2);font-family:var(--fb);font-size:.82rem;font-weight:500;cursor:pointer;border-radius:7px;transition:all .2s;white-space:nowrap;}
+.nt:hover{background:var(--bg-card);color:var(--t1);}
+.nt.active{background:var(--amber);color:#000;font-weight:700;}
+.nbadge{background:var(--red);color:#fff;font-size:.6rem;padding:1px 4px;border-radius:8px;font-family:var(--fm);margin-left:3px;}
+.worker-layout{display:grid;grid-template-columns:250px 1fr;}
+.sidebar{background:var(--bg-panel);border-right:1px solid var(--bdr);padding:1.2rem 0;position:sticky;top:58px;height:calc(100vh - 58px);overflow-y:auto;}
+.worker-profile{padding:.9rem 1.2rem 1.2rem;border-bottom:1px solid var(--bdr);margin-bottom:.8rem;}
+.wa{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,var(--amber),#d97706);display:grid;place-items:center;font-family:var(--fd);font-size:1.1rem;font-weight:900;color:#000;margin-bottom:8px;}
+.trust-bar-container{height:3px;background:var(--bg-el);border-radius:2px;margin-top:4px;}
+.trust-fill{height:100%;background:var(--green);border-radius:2px;width:87%;}
+.snav{padding:0 .65rem;}
+.sni{display:flex;align-items:center;gap:9px;padding:9px 11px;border-radius:7px;font-size:.82rem;cursor:pointer;transition:all .15s;color:var(--t2);margin-bottom:1px;}
+.sni:hover{background:var(--bg-card);color:var(--t1);}
+.sni.active{background:rgba(245,158,11,.1);color:var(--amber);font-weight:500;}
+.worker-main{padding:1.5rem;overflow-y:auto;max-height:calc(100vh - 58px);}
+@media(max-width:900px){.worker-layout{grid-template-columns:1fr}.sidebar{display:none;}}

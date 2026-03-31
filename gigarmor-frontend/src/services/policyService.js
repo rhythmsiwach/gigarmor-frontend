@@ -1,0 +1,1 @@
+export const policyService = { list: async () => [], create: async (payload) => payload };

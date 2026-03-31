@@ -1,0 +1,8 @@
+.btn{padding:10px 22px;border:none;border-radius:8px;font-family:var(--fd);font-size:.95rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;cursor:pointer;transition:all .2s;}
+.btn-a{background:var(--amber);color:#000;box-shadow:0 0 18px rgba(245,158,11,.25);}
+.btn-a:hover{transform:translateY(-2px);box-shadow:0 0 28px rgba(245,158,11,.45);}
+.btn-g{background:var(--green);color:#000;}
+.btn-r{background:var(--red);color:#fff;}
+.btn-o{background:transparent;border:1px solid var(--bdr2);color:var(--t1);}
+.card{background:var(--bg-card);border:1px solid var(--bdr);border-radius:var(--r);}
+.card-hd{padding:1rem 1.4rem;border-bottom:1px solid var(--bdr);display:flex;align-items:center;justify-content:space-between;}

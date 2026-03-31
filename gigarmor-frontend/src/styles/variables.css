@@ -1,0 +1,15 @@
+:root {
+  --bg-deep:#0b0c0f; --bg-panel:#111318; --bg-card:#171a20; --bg-el:#1e2129;
+  --amber:#f59e0b; --amber-g:#fbbf24; --amber-d:#92400e;
+  --green:#10b981; --green-d:#064e3b;
+  --red:#ef4444; --red-d:#7f1d1d;
+  --blue:#3b82f6; --blue-d:#1e3a5f;
+  --cyan:#06b6d4; --cyan-d:#164e63;
+  --violet:#8b5cf6; --violet-d:#2e1065;
+  --t1:#f1f3f5; --t2:#8b949e; --t3:#484f58; --t4:#2d3139;
+  --bdr:#2a2f38; --bdr2:#3d4451;
+  --fd:'Barlow Condensed',sans-serif;
+  --fm:'DM Mono',monospace;
+  --fb:'Outfit',sans-serif;
+  --r:10px;
+}

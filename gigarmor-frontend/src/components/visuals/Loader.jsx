@@ -1,0 +1,1 @@
+export default function Loader() { return <div style={{width:28,height:28,border:'3px solid var(--bdr)',borderTopColor:'var(--amber)',borderRadius:'50%',animation:'spin 1s linear infinite'}} />; }

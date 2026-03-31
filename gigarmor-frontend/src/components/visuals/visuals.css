@@ -1,0 +1,6 @@
+.rain-bg{position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:0;overflow:hidden;}
+.raindrop{position:absolute;width:1px;background:linear-gradient(to bottom,transparent,rgba(160,200,255,.3));animation:rainDrop linear infinite;}
+.sdot{width:7px;height:7px;border-radius:50%;display:inline-block;}
+.sdot-g{background:var(--green);box-shadow:0 0 5px var(--green);animation:blink 2s infinite;}
+.sdot-a{background:var(--amber);box-shadow:0 0 5px var(--amber);animation:blink 2s infinite;}
+.sdot-r{background:var(--red);box-shadow:0 0 5px var(--red);animation:blink 2s infinite;}

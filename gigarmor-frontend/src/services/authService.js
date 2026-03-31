@@ -1,0 +1,1 @@
+export const authService = { login: async () => ({ token: "demo-token" }), logout: async () => true };

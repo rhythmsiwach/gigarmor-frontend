@@ -1,0 +1,1 @@
+export const claimsService = { list: async () => [], triggerDemo: async () => ({ ok: true }) };
